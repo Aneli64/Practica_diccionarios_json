@@ -1,0 +1,14 @@
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/Practica_diccionarios_json.GeneratedMSBuildEditorConfig.editorconfig
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/Practica_diccionarios_json.AssemblyInfoInputs.cache
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/Practica_diccionarios_json.AssemblyInfo.cs
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/Practica_diccionarios_json.csproj.CoreCompileInputs.cache
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/bin/Debug/net7.0/Practica_diccionarios_json
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/bin/Debug/net7.0/Practica_diccionarios_json.deps.json
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/bin/Debug/net7.0/Practica_diccionarios_json.runtimeconfig.json
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/bin/Debug/net7.0/Practica_diccionarios_json.dll
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/bin/Debug/net7.0/Practica_diccionarios_json.pdb
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/Practica_diccionarios_json.dll
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/refint/Practica_diccionarios_json.dll
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/Practica_diccionarios_json.pdb
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/Practica_diccionarios_json.genruntimeconfig.cache
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/ref/Practica_diccionarios_json.dll
