@@ -12,3 +12,6 @@
 /home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/Practica_diccionarios_json.pdb
 /home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/Practica_diccionarios_json.genruntimeconfig.cache
 /home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/ref/Practica_diccionarios_json.dll
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/bin/Debug/net7.0/Newtonsoft.Json.dll
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/Practica_diccionarios_json.csproj.AssemblyReference.cache
+/home/aneli/RiderProjects/Practica_diccionarios_json/Practica_diccionarios_json/obj/Debug/net7.0/Practica_diccionarios_json.csproj.CopyComplete
