@@ -38,7 +38,7 @@ public class JsonToDiccionario
         DatosJson objetoJson = JsonConvert.DeserializeObject<DatosJson>(getContentJson());
         diccionario["id"] = objetoJson.id;
         diccionario["name"] = objetoJson.name;
-        diccionario["air_date"] = objetoJson.air_date;
+        diccionario["air_date"] = objetoJson.airDate;
         diccionario["episode"] = objetoJson.episode;
         diccionario["characters"] = objetoJson.characters;
 
